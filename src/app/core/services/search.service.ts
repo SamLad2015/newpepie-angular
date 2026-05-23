@@ -1,6 +1,5 @@
 import { Injectable } from '@angular/core';
 import { Observable, of, BehaviorSubject } from 'rxjs';
-import { debounceTime, distinctUntilChanged, switchMap } from 'rxjs/operators';
 import { SearchResult, SearchHistoryEntry, SuggestionItem } from '../models/search.model';
 import { Stream, StreamType } from '../models/stream.model';
 

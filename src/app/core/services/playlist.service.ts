@@ -1,6 +1,6 @@
 import { Injectable } from '@angular/core';
 import { BehaviorSubject, Observable } from 'rxjs';
-import { LocalPlaylist, PlaylistStreamEntry } from '../models/playlist.model';
+import { LocalPlaylist } from '../models/playlist.model';
 import { Stream } from '../models/stream.model';
 
 /**

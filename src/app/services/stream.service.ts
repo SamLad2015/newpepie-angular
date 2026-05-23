@@ -4,10 +4,9 @@ import {
   Observable,
   of,
   BehaviorSubject,
-  combineLatest,
   throwError,
 } from 'rxjs';
-import { map, catchError, tap, switchMap } from 'rxjs/operators';
+import { catchError, tap } from 'rxjs/operators';
 import {
   StreamItem,
   StreamType,

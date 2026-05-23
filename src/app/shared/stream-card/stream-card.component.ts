@@ -1,13 +1,13 @@
 import { Component, Input, Output, EventEmitter, ChangeDetectionStrategy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterLink } from '@angular/router';
-import { StreamItem, StreamType } from '../../models';
+import { StreamItem } from '../../models';
 import { DurationPipe, ShortCountPipe } from '../pipes';
 
 @Component({
   selector: 'app-stream-card',
   standalone: true,
-  imports: [CommonModule, RouterLink, DurationPipe, ShortCountPipe],
+  imports: [CommonModule, DurationPipe, ShortCountPipe],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <div class="stream-card" [class.watched]="stream.watchedPercent === 100"
