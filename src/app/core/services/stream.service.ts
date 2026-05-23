@@ -1,5 +1,4 @@
 import { Injectable } from '@angular/core';
-import { HttpClient } from '@angular/common/http';
 import { Observable, of, BehaviorSubject } from 'rxjs';
 import { Stream, StreamType, StreamHistoryEntry } from '../models/stream.model';
 
@@ -61,7 +60,7 @@ export class StreamService {
     }
   ];
 
-  constructor(private http: HttpClient) {}
+  constructor() {}
 
   // Converted from VideoDetailFragment.java loadStream()
   getStream(url: string): Observable<Stream> {
